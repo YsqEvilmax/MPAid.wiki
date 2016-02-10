@@ -8,8 +8,8 @@ The recording list reflects the recordings stored in database directly. You can 
 
 ![Recording List](https://github.com/YsqEvilmax/MPAid/blob/master/MPAid/Resources/Instruction/recordinglist.JPG)
 
-1.Choose different combination of filters, the content in recording list will be changed accordingly.
-2.Double click item in recording list to play the related audio recording. If there are more than one audio recordings for one word in database, the MPAid will try to play different one each time when you double clicked.
+1. Choose different combination of filters, the content in recording list will be changed accordingly.
+2. Double click item in recording list to play the related audio recording. If there are more than one audio recordings for one word in database, the MPAid will try to play different one each time when you double clicked.
 
 # Operation Panel
 The operation panel has 3 tabs. 
@@ -29,12 +29,12 @@ This panel can help you practice your Maori pronunciation with a embedded Maori 
 
 ![Recognizer](https://github.com/YsqEvilmax/MPAid/blob/master/MPAid/Resources/Instruction/recognizer.JPG)
 
-1.Choose a audio input device on your local machine. If there is none, push "refresh" button and try again.
-2.Click "Record" button to record you pronunciation and click "Stop" button to stop recording. Your speech will be stored locally and appear in the left list.
-3.Click "Delete" button to delete any recording that you don't want anymore in the left list.
-4.Click "Analyze" button to see the detail evaluation of your pronunciation.
-5.Click "From file" button to see the recordings stored locally. 
-6.Click "Show Score Report" button to see the overall evaluation of your pronunciation.
+1. Choose a audio input device on your local machine. If there is none, push "refresh" button and try again.
+2. Click "Record" button to record you pronunciation and click "Stop" button to stop recording. Your speech will be stored locally and appear in the left list.
+3. Click "Delete" button to delete any recording that you don't want anymore in the left list.
+4. Click "Analyze" button to see the detail evaluation of your pronunciation.
+5. Click "From file" button to see the recordings stored locally. 
+6. Click "Show Score Report" button to see the overall evaluation of your pronunciation.
 
 ### Recognition Result
 
@@ -45,7 +45,7 @@ This panel is used as a link to a fomant plot which is written in Python.
 
 ![PronunAid](https://github.com/YsqEvilmax/MPAid/blob/master/MPAid/Resources/Instruction/pronunaid.JPG)
 
-1.Click the "open fomant plot" button to pop up the fomant plot.
+1. Click the "open fomant plot" button to pop up the fomant plot.
 
 # Menu Bar
 ## Configurations
