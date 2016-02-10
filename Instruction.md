@@ -1,18 +1,46 @@
+# Overview
+The UI of  MPAid can be roughly divided into 3 parts. They are, namely, recording list on the left bottom, operation panel on the right bottom and menu bar on the top.
 
-# Configurations
+![MPAid](https://github.com/YsqEvilmax/MPAid/blob/master/MPAid/Resources/Instruction/MPAid.jpg)
+
+# Recording List
+The recording list reflects the recordings stored in database directly. You can change the recording list by choosing different combination of filters.
+
+![Recording List](https://github.com/YsqEvilmax/MPAid/blob/master/MPAid/Resources/Instruction/recordinglist.jpg)
+
+1.Choose different combination of filters, the content in recording list will be changed accordingly.
+2.Double click item in recording list to play the related audio recording. If there are more than one audio recordings for one word in database, the MPAid will try to play different one each time when you double clicked.
+
+# Operation Panel
+The operation panel has 3 tabs. 
+
+## Video Player
+The first one is video player, which can help you play video recording of the words if you have uploaded any to the database.
+
+![Video Player](https://github.com/YsqEvilmax/MPAid/blob/master/MPAid/Resources/Instruction/videoplayer.jpg)
+
+1. Choose a word in recording list
+2. Click play button to play the related video recording (if there is any in database).
+3. Click pause button to pause the player
+3. Click stop button to stop playing. 
+
+# Menu Bar
+
+## Configurations
+### System Settings
 The MPAid relies heavily on its system configurations since some 3rd-part systems are embedded. By clicking "Config -> System", you will see a dialog which can help you set those paths of 3rd-part systems.
 
 ![System Dialog](https://github.com/YsqEvilmax/MPAid/blob/master/MPAid/Resources/Instruction/system.jpg)
 
-# Recordings
+### Recordings
 The first time when you run MPAid, this application will initialize a local database and upload all the recording files in %MPAid%Audio folder to this database automatically. That is the reason why it takes more seconds when you run it first time on your local machine.
 
-## Upload
+#### Upload
 If you click the tool bar "Config -> Recording -> Upload" on the top of MPAid, a dialog like this will be popped out, helping you upload your customized recordings to the database.
 
 ![Upload Dialog](https://github.com/YsqEvilmax/MPAid/blob/master/MPAid/Resources/Instruction/upload.jpg)
 
-## Rename
+### Rename
 The recordings used by MPAid need to be named in a certain format. The rename dialog, which can be called by clicking "Config -> Recording -> Rename" on the top of MPAid, is able to help you rename recordings.
 
 ![Rename Dialog](https://github.com/YsqEvilmax/MPAid/blob/master/MPAid/Resources/Instruction/rename.jpg)
