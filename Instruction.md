@@ -24,8 +24,30 @@ The first one is video player, which can help you play video recording of the wo
 3. Click pause button to pause the player
 3. Click stop button to stop playing. 
 
-# Menu Bar
+## Recognizer
+This panel can help you practice your Maori pronunciation with a embedded Maori speech recognition system.
 
+![Recognizer](https://github.com/YsqEvilmax/MPAid/blob/master/MPAid/Resources/Instruction/recognizer.JPG)
+
+1.Choose a audio input device on your local machine. If there is none, push "refresh" button and try again.
+2.Click "Record" button to record you pronunciation and click "Stop" button to stop recording. Your speech will be stored locally and appear in the left list.
+3.Click "Delete" button to delete any recording that you don't want anymore in the left list.
+4.Click "Analyze" button to see the detail evaluation of your pronunciation.
+5.Click "From file" button to see the recordings stored locally. 
+6.Click "Show Score Report" button to see the overall evaluation of your pronunciation.
+
+### Recognition Result
+
+
+
+## Pronounciation Aid
+This panel is used as a link to a fomant plot which is written in Python.
+
+![PronunAid](https://github.com/YsqEvilmax/MPAid/blob/master/MPAid/Resources/Instruction/pronunaid.JPG)
+
+1.Click the "open fomant plot" button to pop up the fomant plot.
+
+# Menu Bar
 ## Configurations
 ### System Settings
 The MPAid relies heavily on its system configurations since some 3rd-part systems are embedded. By clicking "Config -> System", you will see a dialog which can help you set those paths of 3rd-part systems.
