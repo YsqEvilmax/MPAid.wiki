@@ -10,4 +10,4 @@ Department of Electrical and Computing Engineering, The University of Auckland
 
 ##Contributors:
 
-2015.11-2016.2  Shaoqing Yu, Gagandeep Singh, Ding Li
+2015.11-2016.2               Shaoqing Yu, Gagandeep Singh, Ding Li
