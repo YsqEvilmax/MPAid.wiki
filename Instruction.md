@@ -37,8 +37,12 @@ This panel can help you practice your Maori pronunciation with a embedded Maori 
 6. Click "Show Score Report" button to see the overall evaluation of your pronunciation.
 
 ### Recognition Result
+The recognition result dialog will pop up until you click the "Analyze" button on recognizer.
 
+![Recognition Result](https://github.com/YsqEvilmax/MPAid/blob/master/MPAid/Resources/Instruction/recognitionresult.jpg)
 
+1.The word you have select from recording list will be updated in the textbox automatically. If it is not what you have just pronounced, you can change the word in this textbox directly and the analysis in below will be changed accordingly.
+2.Click "OK" button to accept and record this recognition; otherwise, click red cross on the right top to discard the result. 
 
 ## Pronounciation Aid
 This panel is used as a link to a fomant plot which is written in Python.
