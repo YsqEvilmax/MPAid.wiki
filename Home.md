@@ -5,7 +5,9 @@ The MPAid (Maori Pronunciation Aid) is a software aiming to help users to improv
 
 ##Supervisor:
 
-Dr. Watson Catherine
+Dr. Watson Catherine 
+
+Department of Electrical and Computing Engineering, The University of Auckland
 
 ##Contributors:
 
