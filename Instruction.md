@@ -17,9 +17,9 @@ The recordings used by MPAid need to be named in a certain format. The rename di
 
 ![Rename Dialog](https://github.com/YsqEvilmax/MPAid/blob/master/MPAid/Resources/Instruction/rename.jpg)
 
-1.Click "..." button to pick an audio/video recording from your local machine.
-2.Fill all the blanks below by meaningful content.
-3.Click "Test" button to check if it is the audio file that you want to rename.
-4.Click "Rename" to rename or "Cancel" to exit.
+1 Click "..." button to pick an audio/video recording from your local machine.
+2 Fill all the blanks below by meaningful content.
+3 Click "Test" button to check if it is the audio file that you want to rename.
+4 Click "Rename" to rename or "Cancel" to exit.
 
  
