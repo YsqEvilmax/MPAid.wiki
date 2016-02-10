@@ -6,7 +6,7 @@ The UI of  MPAid can be roughly divided into 3 parts. They are, namely, recordin
 # Recording List
 The recording list reflects the recordings stored in database directly. You can change the recording list by choosing different combination of filters.
 
-![Recording List](https://github.com/YsqEvilmax/MPAid/blob/master/MPAid/Resources/Instruction/recordinglist.jpg)
+![Recording List](https://github.com/YsqEvilmax/MPAid/blob/master/MPAid/Resources/Instruction/recordinglist.JPG)
 
 1.Choose different combination of filters, the content in recording list will be changed accordingly.
 2.Double click item in recording list to play the related audio recording. If there are more than one audio recordings for one word in database, the MPAid will try to play different one each time when you double clicked.
@@ -17,7 +17,7 @@ The operation panel has 3 tabs.
 ## Video Player
 The first one is video player, which can help you play video recording of the words if you have uploaded any to the database.
 
-![Video Player](https://github.com/YsqEvilmax/MPAid/blob/master/MPAid/Resources/Instruction/videoplayer.jpg)
+![Video Player](https://github.com/YsqEvilmax/MPAid/blob/master/MPAid/Resources/Instruction/videoplayer.JPG)
 
 1. Choose a word in recording list
 2. Click play button to play the related video recording (if there is any in database).
