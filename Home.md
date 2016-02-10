@@ -1,10 +1,10 @@
 The MPAid (Maori Pronunciation Aid) is a software aiming to help users to improve their Maori pronunciation. It has the HTK as a speech recognition system embedded in, by which the users' Maori pronunciation will be recognized and evaluated. By default, we have already trained a language model with 30 Maori words for user to practice. The user can also upload their own audio recordings into the database.
 
 
-Supervisor:
+##Supervisor:
 
 Dr. Watson Catherine
 
-Contributors:
+##Contributors:
 
-2015.11-2016.2  Shaoqing Yu, Gagandeep Singh, Ding Li
+2015.11-2016.2  ### Shaoqing Yu, ### Gagandeep Singh, ###Ding Li
