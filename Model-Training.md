@@ -6,8 +6,8 @@ Please **DONT** change any code on the scripts in HTK folder unless you have bac
 to be continuing...
 
 # Organization
-\n
 **Original (They are necessary and should be there by defualt)**
+\n
 1. HTK/Batches/  ----  containing all the batch files, which can help you train a language model automatically.
 2. HTK/Dictianries/  ----  containing lexicon.txt, whcih defines all the words in your dictionary as well as their pronunciation. These words need to be sorted alphabetically.
 3. HTK/Grammars/  ----  containing Grammar.gram file to let you define the grammar for recognition.
