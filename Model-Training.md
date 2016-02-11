@@ -3,8 +3,6 @@ I believe that it is meaningless to do the repetitive work again and again; ther
 
 Please **DONT** change any code on the scripts in HTK folder unless you have background knowledge about writing **batch** and **perl** scripts.
 
-to be continuing...
-
 # Organization
 **Original (They are necessary and should be there by defualt)**    
 
@@ -22,5 +20,7 @@ to be continuing...
 2. HTK/MFCs/  ----  containing all of the MFC files, which has the HTK-readable information of an audio recording.
 3. HTK/MLFs/  ----  containing all of the MLF files, which has the important output from HTK.
 
+# Usage
 
+to be continuing...
 
