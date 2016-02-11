@@ -6,6 +6,8 @@ I believe that it is meaningless to do the repetitive work again and again; ther
 Please **DONT** change any code on the scripts in HTK folder unless you have background knowledge about writing **batch** and **perl** scripts.
 
 # Organization
+**Important: the successful training relies heavily on the folder organization, therefore, please do neither move the folders/files nor change their names.**      
+
 **Original (They are necessary and should be there by defualt)**    
 
 1. HTK/Batches/  ----  containing all the batch files, which can help you train a language model automatically.
