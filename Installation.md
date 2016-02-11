@@ -15,7 +15,7 @@ Double click setup.exe to start to install MPAid.
 
 # Run MPAid
 1. Double click MPAid.exe in "%Root%" folder to run.
-2. default account:
+2. default account ----
 user: **admin**
 psw: **admin**
 3. Be patient if it is your first time to run MPAid on your local machine, because the MPAid will **take seconds to create a database automatically and initialize it**.
