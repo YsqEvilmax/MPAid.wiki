@@ -16,4 +16,11 @@ to be continuing...
 6. HTK/Perls/  ----  containing all the perl scripts.
 7. HTK/Tools/  ----  containing all of the tools compiled from HTK.
 
+**Created (They are automatically created during the training process)**   
+
+1. HTK/Evaluations/  ----  containing the result of language model evaluations.
+2. HTK/MFCs/  ----  containing all of the MFC files, which has the HTK-readable information of an audio recording.
+3. HTK/MLFs/  ----  containing all of the MLF files, which has the important output from HTK.
+
+
 
