@@ -26,5 +26,16 @@ Please **DONT** change any code on the scripts in HTK folder unless you have bac
 
 # Usage
 
-to be continuing...
+The "%HTK%Batches" folder is your workbench, where contains all the batch files that you need to train your own language model.
 
+**Notice: This HTK folder is generated for MPAid specially. If you want to create your own language model, please provide your training recordings and lexicon dictionary (replace "%HTK%Dictionaries\lexicon.txt" by yours). The files in "%HTK%HMMs/hmm0" and "%HTK%HMMs/hmm4" need to be adjusted accordingly.** 
+
+1. ‘DataPreparer’ is the batch file used to create the grammar files, dictionaries and mfc files, .mlf files which are necessary in order to generate HMM models. It needs the address of the audio recording as the input, whose name is in the format of "xxx-xxx-content-xxx.wav".
+
+2. ‘HMMGenerator’ is the batch file used to generate all the HMM models starting from 0 to 15 by itself.
+
+3. ‘ModelEvaluator’, it needs address of the audio recording as input and after evaluation it stores results of static recognition (used by MPAid) in "%HTK%Evaluations".
+
+4. ‘Livetest’ is the batch file used for live recognition, just double click it and start the live testing of the created HMM models.
+
+5. ‘RecordingRenamer’ batch file renamed the old recording as follows: R001M → oldfemale-word-hau-R001M. You can change the mapping between old and new names by editing the hex table in the relevant perl script.
