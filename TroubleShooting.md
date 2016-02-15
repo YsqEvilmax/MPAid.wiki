@@ -4,7 +4,7 @@
 
 This must be caused by that the MPAid was installed on system drive (such as C:\) and the automatic database initialization was denied.    
 
-**Solution: ** 
+**Solution:** 
 
 Reinstall after uninstall MPAid.
 
@@ -12,7 +12,7 @@ Reinstall after uninstall MPAid.
 
 There must be some thing wrong with your local database. Maybe you didn't get the appropriate one installed or the access to local database is disabled.
 
-**Solution: ** 
+**Solution:** 
 
 Install MSSQL local databse.
 
@@ -22,6 +22,6 @@ Install MSSQL local databse.
 
 The problem is on your language model.    
 
-**Solution: ** 
+**Solution:** 
 
 Run "HTK/Batches/ModelEvaluator.bat" directly from your computer and see where is the problem. 
