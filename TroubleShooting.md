@@ -1,1 +1,13 @@
-To be continuing...
+# Installation
+
+1. The MPAid cannot be started! Some files cannot be created.
+This must be caused by that the MPAid was installed on system drive (such as C:\) and the automatic database initialization was denied.
+**Solution: ** Reinstall after uninstall MPAid.
+
+2. It takes a long time to start MPAid and finally it failed with an exception "MSSQL link error!"
+There must be some thing wrong with your local database. Maybe you didn't get the appropriate one installed or the access to local database is disabled.
+
+# Using
+
+1. Once the "Analyze" button is clicked, the MPAid stop responding.
+Check your language model please. Run "HTK/Batches/ModelEvaluator.bat" directly from your computer and see where is the problem. 
